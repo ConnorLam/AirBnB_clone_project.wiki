@@ -1,2 +1,10 @@
-`store = {
-}`
+```
+store={
+  session: {
+    id,
+    username,
+   
+  }
+}
+  
+```
